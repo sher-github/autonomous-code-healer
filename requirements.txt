@@ -1,0 +1,5 @@
+langchain-google-genai
+langgraph
+python-dotenv
+PyGithub
+pytest
